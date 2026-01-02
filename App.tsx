@@ -117,10 +117,10 @@ const AppContent: React.FC = () => {
                       initial={{ scale: 0.9, opacity: 0 }}
                       animate={{ scale: 1, opacity: 1 }}
                       transition={{ duration: 1.5, delay: 0.3 }}
-                      className="text-4xl md:text-7xl lg:text-8xl font-syncopate font-bold text-white tracking-[-0.05em] leading-tight uppercase"
+                      className="text-2xl sm:text-4xl md:text-7xl lg:text-8xl font-syncopate font-bold text-white tracking-[-0.05em] leading-tight uppercase"
                       style={{ textShadow: '0 0 30px rgba(255, 255, 255, 0.2)' }}
                     >
-                      <Highlight className="bg-blue-600/10 dark:bg-blue-600/20 px-6 rounded-2xl">
+                      <Highlight className="bg-blue-600/10 dark:bg-blue-600/20 px-2 sm:px-6 rounded-2xl">
                         SUDHANSHU <br className="md:hidden" /> MISHRA
                       </Highlight>
                     </motion.h1>

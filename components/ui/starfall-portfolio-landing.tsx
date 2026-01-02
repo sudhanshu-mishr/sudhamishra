@@ -114,9 +114,9 @@ const PortfolioPage: React.FC<PortfolioPageProps> = ({
                       transition={{ duration: 1.2, ease: "easeOut" }}
                       className="mb-12"
                     >
-                        <h1 className="text-6xl md:text-8xl lg:text-9xl font-syncopate font-bold text-white tracking-tighter mb-8 leading-[0.85] uppercase">
+                        <h1 className="text-3xl sm:text-4xl md:text-8xl lg:text-9xl font-syncopate font-bold text-white tracking-tighter mb-8 leading-[0.85] uppercase">
                             <HeroHighlight containerClassName="h-auto py-0 bg-transparent">
-                                <Highlight className="px-6 rounded-2xl">SUDHANSHU</Highlight>
+                                <Highlight className="px-2 sm:px-6 rounded-2xl">SUDHANSHU</Highlight>
                             </HeroHighlight>
                             <span className="block gradient-text tracking-tighter py-4">MISHRA</span>
                         </h1>

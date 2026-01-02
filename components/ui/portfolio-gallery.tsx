@@ -82,7 +82,7 @@ export function PortfolioGallery({
       <div className="max-w-7xl mx-auto rounded-3xl border border-white/5 bg-white/[0.01] backdrop-blur-xl overflow-hidden">
         {/* Header Section */}
         <div className="relative z-10 text-center pt-24 pb-12 px-8 flex flex-col items-center">
-          <h2 className="text-4xl md:text-6xl font-bold geist-font text-white mb-10 tracking-tighter uppercase">{title}</h2>
+          <h2 className="text-base sm:text-3xl md:text-6xl font-bold geist-font text-white mb-10 tracking-tighter uppercase break-words">{title}</h2>
 
           <AnimatedLayerButton
             className="w-[220px] h-[60px] mb-24"
